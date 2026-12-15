@@ -615,5 +615,16 @@
   "kb": 179,
   "icon": "👕",
   "tone": "t5"
+ },
+ {
+  "id": "V47_Snowboard_Unfall",
+  "kind": "vorrat",
+  "nr": 47,
+  "title": "Unfall beim Snowboarden",
+  "hasAudio": true,
+  "file": "l/V47_Snowboard_Unfall.html",
+  "kb": 336,
+  "icon": "🏂",
+  "tone": "t3"
  }
 ]
