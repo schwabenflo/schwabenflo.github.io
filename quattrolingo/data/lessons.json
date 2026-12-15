@@ -176,6 +176,39 @@
   "kb": 350
  },
  {
+  "id": "2026-12-15_Morgen",
+  "kind": "tag",
+  "date": "2026-12-15",
+  "slot": "Morgen",
+  "silent": true,
+  "hasAudio": false,
+  "title": "Französisch 15.12. Morgen (leise)",
+  "file": "l/2026-12-15_Morgen.html",
+  "kb": 41
+ },
+ {
+  "id": "2026-12-15_Mittag",
+  "kind": "tag",
+  "date": "2026-12-15",
+  "slot": "Mittag",
+  "silent": true,
+  "hasAudio": false,
+  "title": "Französisch 15.12. Mittag (leise)",
+  "file": "l/2026-12-15_Mittag.html",
+  "kb": 41
+ },
+ {
+  "id": "2026-12-15_Abend",
+  "kind": "tag",
+  "date": "2026-12-15",
+  "slot": "Abend",
+  "silent": false,
+  "hasAudio": true,
+  "title": "Französisch 15.12. Abend",
+  "file": "l/2026-12-15_Abend.html",
+  "kb": 350
+ },
+ {
   "id": "V01_Geschaeftlich",
   "kind": "vorrat",
   "nr": 1,
